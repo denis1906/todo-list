@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Мои задачи | ToDo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Список задач</h1>
+        <p class="subtitle">Добавляй, редактируй, удаляй — управляй своими делами</p>
+
+        <!-- Форма добавления задачи -->
+        <div class="input-section">
+            <input type="text" id="newTaskInput" placeholder="Что нужно сделать? ✍️" autocomplete="off">
+            <button id="addBtn" onclick="addTask()">➕ Добавить</button>
+        </div>
+
+        <!-- Список задач -->
+        <ul id="taskList">
+            <!-- Пример задачи для демонстрации (удаляется при старте скрипта) -->
+            <li>✨ Пример задачи: нажми на текст, чтобы отредактировать</li>
+        </ul>
+
+        <!-- Счётчик задач и кнопка очистки -->
+        <div class="footer-info">
+            <span id="taskCounter">0 задач</span>
+            <button id="clearAllBtn" onclick="clearAllTasks()" class="clear-btn">🗑 Очистить всё</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
